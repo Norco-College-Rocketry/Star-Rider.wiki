@@ -1,0 +1,40 @@
+# Overview
+Topics are organized into top-level commands and telemetry topics. Payloads are JSON.
+
+# Telemetry Topics
+Telemetry topics are under the `telemetry` top-level topic, then by location on the vehicle, then by sensor type. e.g., `telemetry/injector/temperature`.
+
+```
+telemetry/chamber/pressure
+telemetry/chamber/temperature
+telemetry/supply/pressure
+telemetry/tank/fuel/pressure
+telemetry/tank/oxidizer/pressure
+telemetry/tank/vent/temperature
+telemetry/thrust
+```
+
+# Command Topics
+Command topics are under the `commands` top-level topic.
+
+```
+commands
+commands/valves/dump
+commands/valves/fuel
+commands/valves/oxidizer
+commands/valves/fill
+```
+
+### Valve Command Payload
+```
+{
+  command: "open" / "close" / "move"
+  position: <angle in degrees>
+}
+```
+
+## Commands
+```
+ABORT
+IGNITE
+```
