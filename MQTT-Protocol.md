@@ -25,16 +25,16 @@ commands/valves/oxidizer
 commands/valves/fill
 ```
 
+## Commands
+```
+ABORT
+IGNITE
+```
+
 ### Valve Command Payload
 ```
 {
   command: "open" / "close" / "move"
   position: <angle in degrees>
 }
-```
-
-## Commands
-```
-ABORT
-IGNITE
 ```
