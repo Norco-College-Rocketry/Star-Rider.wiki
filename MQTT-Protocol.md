@@ -11,6 +11,10 @@ telemetry/supply/pressure
 telemetry/tank/fuel/pressure
 telemetry/tank/oxidizer/pressure
 telemetry/tank/vent/temperature
+telemetry/tank/weight/1
+telemetry/tank/weight/2
+telemetry/tank/weight/3
+telemetry/tank/weight/4
 telemetry/thrust
 ```
 
