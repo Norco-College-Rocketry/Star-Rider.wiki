@@ -14,6 +14,15 @@ telemetry/tank/vent/temperature
 telemetry/thrust
 ```
 
+## Telemetry Payload
+```
+{
+  "timestamp": <unix time in milliseconds>,
+  "value": 309.1,
+  "unit": "psi"
+}
+```
+
 # Command Topics
 Command topics are under the `commands` top-level topic.
 
@@ -34,7 +43,7 @@ IGNITE
 ### Valve Command Payload
 ```
 {
-  command: "open" / "close" / "move"
-  position: <angle in degrees>
+  "command": <"open" / "close" / "move">,
+  "position": <angle in degrees>
 }
 ```
