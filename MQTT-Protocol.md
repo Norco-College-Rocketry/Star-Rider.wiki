@@ -27,27 +27,32 @@ telemetry/thrust
 }
 ```
 
-# Command Topics
-Command topics are under the `commands` top-level topic.
+# Commands
+Command are send to the `commands` top-level topic.
 
-```
-commands
-commands/valves/dump
-commands/valves/fuel
-commands/valves/oxidizer
-commands/valves/fill
-```
-
-## Commands
-```
-ABORT
-IGNITE
-```
-
-### Valve Command Payload
+## Command Payload
 ```
 {
-  "command": <"open" / "close" / "move">,
-  "position": <angle in degrees>
+  "command": <command>,
+  "parameters": {<parameter key-value pairs}
 }
 ```
+## Commands
+
+### `ABORT`
+Initiates the abort sequence.
+#### Parameters
+None
+
+### `IGNITE`
+Initiates pyrotechnic igniter
+#### Parameters
+None
+
+### `VALVE`
+Commands valve to move to a specified position
+#### Parameters
+| Key | Ex. Value | Description |
+| --- | --------- | ----------- |
+| `value` | `FV01` | P&ID label for the valve to be commanded.
+| `position` | `<open/close>` | Commanded position for the value to move to.
