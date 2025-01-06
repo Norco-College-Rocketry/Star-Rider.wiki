@@ -13,7 +13,18 @@ All telemetry packets are marked with the `0x10` packet type. The Telemetry Type
 
 # Command Packets (`0x20`)
 
+## LED (`0x01`)
+| Packet Type | Command Type | P&ID Controller Label | LED State |
+| --- | --- | --- | --- |
+| `0x20` | `0x01` | ex. `01` | `0`, `1`, or `2` to toggle |
+
 ## Valve (`0x02`)
 | Packet Type | Command Type | P&ID Controller Label | Position |
 | --- | --- | --- | --- |
 | `0x20` | `0x02` | ex. `01` | `0` or `1` (close or open, respectively) |
+
+## PT Calibration (`0x03`)
+Commands sensor controller to use one of a set of hard-coded calibration values for a given PT.
+| Packet Type | Command Type | P&ID Controller Label | PT Label |
+| --- | --- | --- | --- |
+| `0x20` | `0x03` | ex. `01` | `1`, `2`, `3`, `4`, or `5` |
