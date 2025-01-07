@@ -16,7 +16,7 @@ All telemetry packets are marked with the `0x10` packet type. The Telemetry Type
 ## LED (`0x01`)
 | Packet Type | Command Type | P&ID Controller Label | LED State |
 | --- | --- | --- | --- |
-| `0x20` | `0x01` | ex. `01` | `0`, `1`, or `2` to toggle |
+| `0x20` | `0x01` | ex. `01` | `0` (on), `1` (off), or `2` (toggle) |
 
 ## Valve (`0x02`)
 | Packet Type | Command Type | P&ID Controller Label | Position |
