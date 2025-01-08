@@ -22,6 +22,7 @@ telemetry/thrust
 ```
 {
   "timestamp": <unix time in milliseconds>,
+  "label": "PT01",
   "value": 309.1,
   "unit": "psi"
 }
