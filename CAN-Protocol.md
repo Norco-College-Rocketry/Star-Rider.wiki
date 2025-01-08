@@ -8,7 +8,7 @@ All telemetry packets are marked with the `0x10` packet type. The Telemetry Type
 
 ## Pressure (`0x02`)
 | Packet Type | P&ID Controller Label | P&ID Sensor Label | Telemetry Type | Values |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | `0x10` | ex. `01` | ex. `02` | `0x02` | pressure (float, psi) |
 
 # Command Packets (`0x20`)
