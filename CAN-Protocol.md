@@ -33,3 +33,9 @@ Commands sensor controller to use one of a set of hard-coded calibration values 
 | Packet Type | Command Type | P&ID Controller Label | PT Label |
 | --- | --- | --- | --- |
 | `0x20` | `0x03` | ex. `01` | `1`, `2`, `3`, `4`, or `5` |
+
+## Controller Mode (`0x04`)
+Changes the sensor controller conversion mode to voltage, pressure, pressure with calibration equation, and temperature.
+| Packet Type | Command Type | P&ID Controller Label | Mode |
+| --- | --- | --- | --- |
+| `0x20` | `0x04` | ex. `01` | `0` (Voltage), `1` (Pressure), `2` (Calibrated Pressure), `3` (Temperature) |
