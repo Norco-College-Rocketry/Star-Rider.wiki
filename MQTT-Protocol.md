@@ -55,5 +55,5 @@ Commands valve to move to a specified position
 #### Parameters
 | Key | Ex. Value | Description |
 | --- | --------- | ----------- |
-| `value` | `FV01` | P&ID label for the valve to be commanded.
+| `valve` | `FV01` | P&ID label for the valve to be commanded.
 | `position` | `<open/close>` | Commanded position for the value to move to.
