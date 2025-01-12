@@ -16,6 +16,11 @@ All telemetry packets are marked with the `0x10` packet type. The Telemetry Type
 | --- | --- | --- | --- | --- |
 | `0x10` | ex. `01` | ex. `02` | `0x03` | temperature (float, C) |
 
+## Weight (`0x04`)
+| Packet Type | P&ID Controller Label | P&ID Transmitter Label | Telemetry Type | Values |
+| --- | --- | --- | --- | --- |
+| `0x10` | ex. `01` | ex. `02` | `0x04` | weight (float, kg) |
+
 # Command Packets (`0x20`)
 
 ## LED (`0x01`)
