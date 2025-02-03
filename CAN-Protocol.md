@@ -6,12 +6,12 @@
 | 0x32 | PT-F | Fill PT |
 | 0x33 | PT-C | Chamber PT |
 | 0x34 | PT-I | Injector PT |
-| 0x35 | TT-V | Vent TT |
-| 0x36 | TT-C | Chamber TT |
 | 0x60 | FV-04 | Emergency dump valve |
 | 0x61 | FV-03 | Main oxidizer valve |
 | 0x62 | FV-01 | Main fuel valve |
 | 0x63 | FV-02 | Vent valve |
+| 0x70 | TT-V | Vent TT |
+| 0x71 | TT-C | Chamber TT |
 | 0x400 |  | Proxy Box
 | 0x401 | | Sensor controller 1
 | 0x402 | | Sensor controller 2
