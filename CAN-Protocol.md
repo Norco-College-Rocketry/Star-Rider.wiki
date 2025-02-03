@@ -1,17 +1,17 @@
 # IDs
 | ID | P&ID Label | Comment |
 | --- | --- | --- |
-| 0x030 | PT-02 | Oxidizer PT |
-| 0x031 | PT-01 | Fuel PT |
-| 0x032 |  | Fill PT |
-| 0x033 |  | Chamber PT |
-| 0x034 |  | Injector PT |
-| 0x035 |  | Vent TT |
-| 0x036 |  | Chamber TT |
-| 0x060 | FV-04 | Emergency dump valve |
-| 0x061 | FV-03 | Main oxidizer valve |
-| 0x062 | FV-01 | Main fuel valve |
-| 0x063 | FV-02 | Vent valve |
+| 0x30 | PT-02 | Oxidizer PT |
+| 0x31 | PT-01 | Fuel PT |
+| 0x32 |  | Fill PT |
+| 0x33 |  | Chamber PT |
+| 0x34 |  | Injector PT |
+| 0x35 |  | Vent TT |
+| 0x36 |  | Chamber TT |
+| 0x60 | FV-04 | Emergency dump valve |
+| 0x61 | FV-03 | Main oxidizer valve |
+| 0x62 | FV-01 | Main fuel valve |
+| 0x63 | FV-02 | Vent valve |
 | 0x400 |  | Proxy Box
 | 0x401 | | Sensor controller 1
 | 0x402 | | Sensor controller 2
