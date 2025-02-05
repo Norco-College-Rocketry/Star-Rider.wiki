@@ -10,7 +10,7 @@
 | 0x61 | FV1-E | Main oxidizer valve |
 | 0x62 | FV2-E | Main fuel valve |
 | 0x63 | FV3-E | Vent valve |
-| 0x63 | FV-S | Fill supply valve |
+| 0x64 | FV-S | Fill supply valve |
 | 0x70 | TT-V | Vent TT |
 | 0x71 | TT-C | Chamber TT |
 | 0x400 |  | Proxy Box
