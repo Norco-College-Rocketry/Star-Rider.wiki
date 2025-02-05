@@ -4,8 +4,8 @@
 | 0x30 | PT1-T | Oxidizer PT |
 | 0x31 | PT2-T | Fuel PT |
 | 0x32 | PT-S | Fill Supply PT |
-| 0x33 | PT-C | Chamber PT |
-| 0x34 | PT-I | Injector PT |
+| 0x33 | PT1-E | Chamber PT |
+| 0x34 | PT2-E | Injector PT |
 | 0x60 | FV4-E | Emergency dump valve |
 | 0x61 | FV1-E | Main oxidizer valve |
 | 0x62 | FV2-E | Main fuel valve |
