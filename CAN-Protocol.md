@@ -11,8 +11,8 @@
 | 0x62 | FV2-E | Main fuel valve |
 | 0x63 | FV3-E | Vent valve |
 | 0x64 | FV-S | Fill supply valve |
-| 0x70 | TT-V | Vent TT |
-| 0x71 | TT-C | Chamber TT |
+| 0x70 | TT-T | Vent TT |
+| 0x71 | TT-E | Chamber TT |
 | 0x400 |  | Proxy Box
 | 0x401 | | Sensor controller 1
 | 0x402 | | Sensor controller 2
