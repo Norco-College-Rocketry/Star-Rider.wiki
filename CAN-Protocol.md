@@ -28,7 +28,7 @@ All telemetry packets are marked with the `0x10` packet type.
 
 # Command Packets (`0x20`-`0x2F`)
 
-## LED (`0x01`)
+## LED (`0x21`)
 | Packet Type | CAN ID | LED State |
 | --- | --- | --- |
 | `0x21` | uint16 | `0` (on), `1` (off), or `2` (toggle) |
