@@ -3,13 +3,14 @@
 | --- | --- | --- |
 | 0x30 | PT1-T | Oxidizer PT |
 | 0x31 | PT2-T | Fuel PT |
-| 0x32 | PT-S | Supply PT |
+| 0x32 | PT-S | Fill Supply PT |
 | 0x33 | PT-C | Chamber PT |
 | 0x34 | PT-I | Injector PT |
-| 0x60 | FV-04 | Emergency dump valve |
-| 0x61 | FV-03 | Main oxidizer valve |
-| 0x62 | FV-01 | Main fuel valve |
-| 0x63 | FV-02 | Vent valve |
+| 0x60 | FV4-E | Emergency dump valve |
+| 0x61 | FV1-E | Main oxidizer valve |
+| 0x62 | FV2-E | Main fuel valve |
+| 0x63 | FV3-E | Vent valve |
+| 0x63 | FV-S | Fill supply valve |
 | 0x70 | TT-V | Vent TT |
 | 0x71 | TT-C | Chamber TT |
 | 0x400 |  | Proxy Box
