@@ -18,9 +18,9 @@
 | 0x402 | | Sensor controller 2
 | 0x403 | | Sensor controller 3
 | 0x404 | | Sensor controller 4
-| 0x404 | | servo controller 1
-| 0x405 | | servo controller 2
-| 0x406 | | servo controller 3
+| 0x405 | | servo controller 1
+| 0x406 | | servo controller 2
+| 0x407 | | servo controller 3
 
 # Telemetry Packets (`0x10`)
 All telemetry packets are marked with the `0x10` packet type.
