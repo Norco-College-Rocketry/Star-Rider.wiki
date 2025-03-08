@@ -21,7 +21,8 @@
 | 0x405 | | Servo controller 1
 | 0x406 | | Servo controller 2
 | 0x407 | | Servo controller 3
-| 0x408 | | Sensor controller 5
+| 0x408 | | Sensor controller 4
+| 0x409 | | Sensor controller 5
 
 # Telemetry Packets (`0x10`)
 All telemetry packets are marked with the `0x10` packet type.
