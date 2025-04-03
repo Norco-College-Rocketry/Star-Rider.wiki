@@ -5,3 +5,4 @@ List of places to change from Olivine once the official name is voted for:
   - [ ] Repo name
   - [ ] Repo description
 - [ ] [Operations application README](https://github.com/Norco-College-Rocketry/Operations)
+- [ ] OpenMCT
