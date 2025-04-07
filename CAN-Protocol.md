@@ -7,23 +7,23 @@
 | 0x32 | PT-F101 | Supply Pressure |
 | 0x33 | PT-C201 | Chamber Pressure |
 | 0x34 | PT-EI202 | Injector Pressure |
-| 0x60 | SV-N204 | Solenoid dump valve |
-| 0x60 | SV-N102 | Remote dump valve |
-| 0x61 | SV-N201 | Main oxidizer valve |
-| 0x62 | SV-E204 | Main fuel valve |
-| 0x63 | SV-N202 | Vent valve |
-| 0x64 | SV-N101 | Fill supply valve |
+| 0x60 | SV-N204 | Solenoid Dump Valve |
+| 0x60 | SV-N102 | Remote Dump Valve |
+| 0x61 | SV-N201 | Main Oxidizer Valve |
+| 0x62 | SV-E204 | Main Fuel Valve |
+| 0x63 | SV-N202 | Vent Valve |
+| 0x64 | SV-N101 | Fill Supply Valve |
 | 0x70 | TC-N204 | Vent Temperature |
 | 0x71 | TC-C203 | Chamber Temperature |
 | 0x400 | | Proxy Box
-| 0x401 | | Sensor controller 1
-| 0x402 | | Sensor controller 2
-| 0x403 | | Sensor controller 3
-| 0x404 | | Sensor controller 4
-| 0x405 | | Servo controller 1
-| 0x406 | | Servo controller 2
-| 0x407 | | Servo controller 3
-| 0x408 | | Sensor controller 5
+| 0x401 | | Sensor Controller 1
+| 0x402 | | Sensor Controller 2
+| 0x403 | | Sensor Controller 3
+| 0x404 | | Sensor Controller 4
+| 0x405 | | Servo Controller 1
+| 0x406 | | Servo Controller 2
+| 0x407 | | Servo Controller 3
+| 0x408 | | Sensor Controller 5
 
 # Telemetry Packets (`0x10`)
 All telemetry packets are marked with the `0x10` packet type.
