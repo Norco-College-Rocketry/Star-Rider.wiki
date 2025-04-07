@@ -1,19 +1,20 @@
 # IDs
 | ID | P&ID Label | Comment |
 | --- | --- | --- |
-| 0x30 | PT1-T | Oxidizer PT |
-| 0x31 | PT2-T | Fuel PT |
-| 0x32 | PT-S | Fill Supply PT |
-| 0x33 | PT1-E | Chamber PT |
-| 0x34 | PT2-E | Injector PT |
-| 0x60 | FV4-E | Emergency dump valve |
-| 0x61 | FV1-E | Main oxidizer valve |
-| 0x62 | FV2-E | Main fuel valve |
-| 0x63 | FV3-E | Vent valve |
-| 0x64 | FV-S | Fill supply valve |
-| 0x70 | TT-T | Vent TT |
-| 0x71 | TT-E | Chamber TT |
-| 0x400 |  | Proxy Box
+| 0x29 | PT-ET205 | Tank Pressure |
+| 0x30 |  | Oxidizer Pressure |
+| 0x31 |  | Fuel Pressure |
+| 0x32 | PT-F101 | Supply Pressure |
+| 0x33 | PT-C201 | Chamber Pressure |
+| 0x34 | PT-EI202 | Injector Pressure |
+| 0x60 | SV-N102 | Remote dump valve |
+| 0x61 | SV-N201 | Main oxidizer valve |
+| 0x62 | SV-E204 | Main fuel valve |
+| 0x63 | SV-N202 | Vent valve |
+| 0x64 | SV-N101 | Fill supply valve |
+| 0x70 | TC-N204 | Vent Temperature |
+| 0x71 | TC-C203 | Chamber Temperature |
+| 0x400 | | Proxy Box
 | 0x401 | | Sensor controller 1
 | 0x402 | | Sensor controller 2
 | 0x403 | | Sensor controller 3
