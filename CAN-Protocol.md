@@ -10,7 +10,7 @@
 | 0x60 | SV-N204 | Solenoid Dump Valve |
 | 0x60 | SV-N102 | Remote Dump Valve |
 | 0x61 | SV-N201 | Main Oxidizer Valve |
-| 0x62 | SV-E204 | Main Fuel Valve |
+| 0x62 | SV-E203 | Main Fuel Valve |
 | 0x63 | SV-N202 | Vent Valve |
 | 0x64 | SV-N101 | Fill Supply Valve |
 | 0x70 | TC-N204 | Vent Temperature |
