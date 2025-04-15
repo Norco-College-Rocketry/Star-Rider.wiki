@@ -31,7 +31,7 @@ telemetry/current
 }
 ```
 
-# Valve Position Telemetry Payload
+## Valve Position Telemetry Payload
 ```jsonc
 {
   "timestamp": 1744708825844, // unix time in milliseconds
