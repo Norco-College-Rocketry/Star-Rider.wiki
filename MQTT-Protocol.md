@@ -22,12 +22,21 @@ telemetry/current
 ```
 
 ## Telemetry Payload
-```
+```jsonc
 {
-  "timestamp": <unix time in milliseconds>,
-  "label": "PT01",
-  "value": 309.1,
+  "timestamp": 1744708825844, // unix time in milliseconds
+  "label": "PT-EI202", // P&ID label
+  "value": 309.1, // floating-point number
   "unit": "psi"
+}
+```
+
+# Valve Position Telemetry Payload
+```jsonc
+{
+  "timestamp": 1744708825844, // unix time in milliseconds
+  "label": "SV-E203", // P&ID label
+  "value": "open", // 'open', 'closed', or floating-point number indicating position in degrees
 }
 ```
 
