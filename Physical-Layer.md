@@ -1,6 +1,6 @@
 # Sensor Interface Assignments
 See https://github.com/Norco-College-Rocketry/Olivine/wiki/CAN-Protocol#ids
-| Interface S\N | Sensor P&ID Number |
+| Interface S/N | Sensor P&ID Number |
 | --- | --- |
 | 1 | PT-F101 |
 | 2 | PT-ET205 |
