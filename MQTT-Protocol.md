@@ -62,6 +62,11 @@ Initiates pyrotechnic igniter
 #### Parameters
 None
 
+### `TARE`
+Starts 5 second tare operation on all four load cells.
+#### Parameters
+None
+
 ### `VALVE`
 Commands valve to move to a specified position
 #### Parameters
