@@ -7,7 +7,7 @@
 | 0x32 | PT-F101 | Supply Pressure |
 | 0x33 | PT-C201 | Chamber Pressure |
 | 0x34 | PT-EI202 | Injector Pressure |
-| 0x60 | SV-N204 | Solenoid Dump Valve |
+| 0x59 | SV-N204 | Solenoid Dump Valve |
 | 0x60 | SV-N102 | Remote Dump Valve |
 | 0x61 | SV-N201 | Main Oxidizer Valve |
 | 0x62 | SV-E203 | Main Fuel Valve |
