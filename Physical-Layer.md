@@ -9,19 +9,16 @@ See https://github.com/Norco-College-Rocketry/Olivine/wiki/CAN-Protocol#ids
 | 5 | TC-C203 |
 
 # Wire Color Codes
-| Function | Option A    | Option B     | Av. Connectors|
+| Function | Option A    | Option B     | Option C      |
 | -------- | ----------- | ------------ | --------------|
-| CAN High | Green/White | Orange/White |3              |
-| CAN Low  | Green       | Orange       |1              |
-| 5V       | Blue        | Brown/White  |4              |
-| Ground   | Blue/White  | Brown        |2              |
+| CAN High | Green/White | Orange/White | Yellow        |
+| CAN Low  | Green       | Orange       | Blue          |
+| 5V       | Blue        | Brown/White  | Red           |
+| Ground   | Blue/White  | Brown        | Black         |
 
 # Aviation Connector Pins
-| Pins|
-|   1|
-|   2|
-|   3|
-|   4|
-
-# Pinouts
-TODO
+| Pins | Connection |
+|   1  |  CAN Low   |
+|   2  |    Ground  |
+|   3  |  CAN High  |
+|   4  |      5v    |
