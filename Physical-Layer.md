@@ -18,6 +18,7 @@ See https://github.com/Norco-College-Rocketry/Olivine/wiki/CAN-Protocol#ids
 
 # Aviation Connector Pins
 | Pins | Connection |
+|------|------------|
 |   1  |  CAN Low   |
 |   2  |    Ground  |
 |   3  |  CAN High  |
