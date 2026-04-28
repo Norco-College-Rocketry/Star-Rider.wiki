@@ -16,5 +16,12 @@ See https://github.com/Norco-College-Rocketry/Olivine/wiki/CAN-Protocol#ids
 | 5V       | Blue        | Brown/White  |4              |
 | Ground   | Blue/White  | Brown        |2              |
 
+# Aviation Connector Pins
+| Pins|
+|   1|
+|   2|
+|   3|
+|   4|
+
 # Pinouts
 TODO
